@@ -1,3 +1,3 @@
 # Interviews
 
-*  [First Interview About Mental Health and Emotional Crisis](S1/MS2/Interview-mental-health-and-Emotional-crisis (1).mp3)
+*  [First Interview About Mental Health and Emotional Crisis](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-mental-health-and-Emotional-crisis%20(1).mp3)
