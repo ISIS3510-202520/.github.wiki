@@ -38,4 +38,15 @@
 | 3 | A family has just received the news that a close family member has passed away. | They look like they are suffering because they don't know what to do or how to feel. | The emotions they are feeling seem too strong, and they don’t know how to react. | A teenage boy is sitting on a cold sofa, sick. He looks tired, sad, and shocked. |
 | 4 | A library full of students during final exams. | They look stressed because they have been there all day and everybody is focused on their laptops. | The library is full of students, and everyone there feels grumpy, tired, and stressed. | A twenty-year-old man who is stressed, using headphones to try to concentrate, but looks unmotivated, resigned, and sad. |
 
+## Second Situations for University Gastronomic Offer
+
+| Situation | What | How | Why | Who |
+|-----------|------|-----|-----|-----|
+| **1 - Looking for a quick lunch between classes** | A student has usually 10-20 minutes before the next class and needs to find somewhere to eat nearby. | They quickly walk around campus or check their phone, scanning for a place that looks fast enough, sometimes asking friends. | They want to make the most of their short break without being late for class. | The student, possibly classmates giving suggestions, food vendors. |
+| **2 - Trying something new but not knowing where to go** | The student feels like trying a new place but doesn’t know what options exist or what they offer. | Browsing social media, asking friends, or walking around to see menus — often without finding clear info. | They want variety, but the lack of a centralized source of information makes decision-making unconfortable. | The student, friends, and nearby restaurant owners. |
+| **3 - Looking for food at off-peak hours** | After a late class, the student craves something specific, but many places are closed. | Walking to known spots only to find shutters down, checking online if opening hours are listed (often outdated). | They want to satisfy a craving, but inconsistent or unavailable schedule information causes frustration. | The student, food business owners who may not publicize accurate hours. |
+| **4 - Finding a place that fits budget and preferences** | The student wants to eat within a certain budget and with specific preferences. | Searching through known places, scanning menus if available, or relying on "voz a voz". | They want food that meets their needs without wasting time or overspending. | The student, peers recommending places, restaurant staff. |
+| **5 - Discovering promotions or special offers** | The student hopes to find discounts or meal deals near campus. | Checking social media pages of local businesses or spotting posters while walking. | They want to save money, but without a single platform, they often miss out on deals. | The student, restaurant owners posting offers on different channels. |
+
+
 
