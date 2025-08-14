@@ -8,13 +8,13 @@
 
 *  [First Interview About University Interactive Map](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interactive-university-map-interview.mp3)
 
-* [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/entrevista_ofertagastronomica2_complete.mp3)
+* [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/JuanRamirez_entrevista_ofertagastronomica2_complete.mp3)
 
 
 ## Interview Summary 
 * [Second Interview About Mental Health and Emotional Crisis Summary](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/Second%20Interview%20Summary%20%20mental%20health%20and%20emotional%20crisis.mp3)
 
-* [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/entrevista_ofertagastronomica2.mp3)
+* [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/JuanRamirez_entrevista_ofertagastronomica2_resumen.mp3)
 
 * [University interactive map summary](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/university%20interactive%20map%20summary.m4a)
 
