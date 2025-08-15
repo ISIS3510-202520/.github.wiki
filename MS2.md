@@ -33,6 +33,35 @@
 | **3 - Navigating building layouts** | He encounters a mismatched floor numbering (like the ML second floor actually being the entry point to the building)| Walking lost and checking room numbers | They want to get to class efficiently, but inconsistencies in building floor numbering cause confusion | The student, trying to navigate through a building in order to get to a specific classroom |
 | **4 - Finding places to study** | He searches for study spots with a table, chair, and outlet, | Looking through hallways, checking corners, and sometimes finding crowded or unsuitable spots. | They want a comfortable place to work or eat. No signage makes the search hard. | The student, looking for a place to study where he has a table, chair, and outlet for his computer or phone|
 
+##  First Situations for Mental Health and Emotional Crisis (Sara Rozo)
+| Situation | What | How | Why | Who |
+|-----------|------|-----|-----|-----|
+| 1 | The user is in a public space, surrounded by people, and is going through an emotional crisis because she feels uncertain about her future. She keeps her gaze low, occasionally glancing around as if checking if someone is looking at her. | She feels anxious; her breathing is shallow, and her heartbeat is faster than normal. Her hands are clenched, and she’s pressing her lips together to keep from crying. She’s trying hard to hold everything in, but her eyes look tense. | She doesn’t want people around her to notice what’s happening. She hasn’t learned how to manage intense emotions in the moment, and she can’t contact her therapist because he’s busy. She feels stuck and afraid the situation might get worse if she loses control in public. | A young, intelligent university student, ambitious, used to achieving good results, and with perfectionist traits. |
+| 2 | The user has just finished a phone call with her boyfriend that turned into a big argument. She’s sitting still, holding her phone, staring at the screen without typing anything. | She’s about to cry; her eyes are red, and her tears are about to fall. Her chest feels heavy, and she keeps unlocking her phone as if wanting to text him, but then stops. She can’t focus on anything, not even the study materials for tomorrow’s important exam. | She’s alone and overwhelmed. Talking to someone might help, but she knows it could take a lot of time. The songs in her playlist remind her of him, making her even more upset. When she searches online for help, she finds too many options and doesn’t know which ones are actually useful,she doesn’t want to waste time on content that’s just nice quotes without real solutions. She needs something fast and effective to calm down. | A young woman in a seven-month relationship, deeply in love with her boyfriend. She values her relationship a lot but is also committed to maintaining good grades. |
+| 3 | The user is lying on his bed, holding his phone, scrolling through ideas about personal growth. It’s summer vacation, and he hasn’t been doing any activities since he broke up with his girlfriend two months ago. | He feels motivated to change his lifestyle and is scrolling through his phone looking for ideas to improve his mental health. | He knows from past experience that he can get discouraged quickly, and once classes begin, he won’t have as much free time. He wants a way to stay constant with his habits so the changes actually last.| A young man, calm and reflective, with good emotional self-control.|
+| 4 | The user is walking through the university hallways on a gray, cloudy day. His head is slightly down, and he avoids eye contact with anyone passing by. His steps are slow, and he keeps his hands in his pockets. | He feels uncomfortable pressure in his chest that makes it hard to concentrate. He’s quiet and doesn’t show much expression on his face. His eyes are fixed forward, but he doesn’t seem to be paying attention to where he’s going. | He’s not sure if what he feels is loneliness, because he doesn’t have friends, or guilt, since talking to people feels very hard for him. He just wants the pressure to go away, but he has never been taught emotional selfawareness tools, so he doesn’t know where to start. | A young man, university student, shy but humble, and very hard on himself. |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ##  Second Situations for Mental Health and Emotional Crisis
 | Situation | What | How | Why | Who |
 |-----------|------|-----|-----|-----|
