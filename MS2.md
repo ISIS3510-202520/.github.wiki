@@ -56,6 +56,6 @@
 | Situation | What | How | Why | Who |
 |-----------|------|-----|-----|-----|
 |1|The users are planning what courses should they enroll in the next semester.|They look at their past courses, canvas curriculum sheet or excel.|They want to graduate from the degree they are currently involved.|From teenagers to adults. University students come from all over the country and some from abroad.|
-|2|The user is using the Orion platform to determine their advancement on a specific subject.|The user enters manually the tasks and exams, its respective percentage and obtained grade.|User wants to know how much grade he needs to approve a subject.|From teenagers to adults. University students come from all over the country and some from abroad.|
-|3| | | | |
-|4| | | | |
+|2|The users are using the Orion platform to determine their advancement on a specific subject.|The users enter manually the tasks and exams, its respective percentage and obtained grade.|Users want to know how much grade they need to approve a subject.|From teenagers to adults. University students come from all over the country and some from abroad.|
+|3|The users want to know their missing tasks to finish their degree.|They are using CAPP tool in BANNER university platform.|It is the only tool that allows a student to track its degree progress. From subjects coursed to requisites to graduate.|From teenagers to adults. University students come from all over the country and some from abroad.|
+|4|The users are changing the curriculum plan and want to know how would their new degree path would look like.|They just think of it, and maybe do some doodles in a Cavas board.|Maybe they failed a subject, or they couldnt enroll on a specific course.|From teenagers to adults. University students come from all over the country and some from abroad.|
