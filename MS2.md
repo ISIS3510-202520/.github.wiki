@@ -56,6 +56,6 @@
 | Situation | What | How | Why | Who |
 |-----------|------|-----|-----|-----|
 |1|The users are planning what courses should they enroll in the next semester.|They look at their past courses, canvas curriculum sheet or excel.|They want to graduate from the degree they are currently involved.|From teenagers to adults. University students come from all over the country and some from abroad.|
-|2| | | | |
+|2|The user is using the Orion platform to determine their advancement on a specific subject.|The user enters manually the tasks and exams, its respective percentage and obtained grade.|User wants to know how much grade he needs to approve a subject.|From teenagers to adults. University students come from all over the country and some from abroad.|
 |3| | | | |
 |4| | | | |
