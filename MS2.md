@@ -29,7 +29,7 @@
 
 # Journey Maps
 
-* 
+* [Journey map 1: student gets a bad grade in exam](https://github.com/ISIS3510-202520/.github/wiki/MS2#journey-map-student-gets-a-bad-grade-in-exam)
 
 ## Situations for University Interactive Map
 
