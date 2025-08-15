@@ -84,9 +84,9 @@ This structure should include at least all the questions made in the interviews 
 
 <img width="1217" height="615" alt="Situation, student gets a bad grade in exam" src="https://github.com/user-attachments/assets/65a8592f-0f3c-4e8c-9dbc-f904057bf612" />
 
-## Journey map 2: 
+## Journey map 2: Students gets hungry and doesnt have much time
 
-#TODO
+<img width="1451" height="693" alt="image" src="https://github.com/user-attachments/assets/ad0f141b-746f-49e6-99c0-5d9df9fd55b1" />
 
 
 # 6. Describe the performed brainstorming proces:
