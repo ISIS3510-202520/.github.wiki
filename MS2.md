@@ -73,7 +73,7 @@
 | 3 | A family has just received the news that a close family member has passed away. | They look like they are suffering because they don't know what to do or how to feel. | The emotions they are feeling seem too strong, and they don’t know how to react. | A teenage boy is sitting on a cold sofa, sick. He looks tired, sad, and shocked. |
 | 4 | A library full of students during final exams. | They look stressed because they have been there all day and everybody is focused on their laptops. | The library is full of students, and everyone there feels grumpy, tired, and stressed. | A twenty-year-old man who is stressed, using headphones to try to concentrate, but looks unmotivated, resigned, and sad. |
 
-## Second Situations for University Gastronomic Offer
+## Second Situations for University Gastronomic Offer (Juan Ramírez)
 
 | Situation | What | How | Why | Who |
 |-----------|------|-----|-----|-----|
