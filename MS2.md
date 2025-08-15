@@ -10,6 +10,7 @@
 
 * [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/JuanRamirez_entrevista_ofertagastronomica2_complete.mp3)
 
+* [Academic Tracking for Students](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Academic%20Tracking%20for%20Students%20(Carlos%20Pe%C3%B1a).m4a)
 
 ## Interview Summary 
 * [Second Interview About Mental Health and Emotional Crisis Summary](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/Second%20Interview%20Summary%20%20mental%20health%20and%20emotional%20crisis.mp3)
@@ -49,4 +50,12 @@
 | **5 - Discovering promotions or special offers** | The student hopes to find discounts or meal deals near campus. | Checking social media pages of local businesses or spotting posters while walking. | They want to save money, but without a single platform, they often miss out on deals. | The student, restaurant owners posting offers on different channels. |
 
 
+## Academic Tracking for Students
 
+
+| Situation | What | How | Why | Who |
+|-----------|------|-----|-----|-----|
+|1| | | | |
+|2| | | | |
+|3| | | | |
+|4| | | | |
