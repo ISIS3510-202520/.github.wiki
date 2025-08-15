@@ -101,4 +101,5 @@
 
 ## Journey map: student gets a bad grade in exam
 
-<img width="2434" height="1230" alt="Situation, student gets a bad grade in exam" src="https://github.com/user-attachments/assets/b32d0c48-27b9-413e-9af4-1f3b8d2ea74b" />
+<img width="1217" height="615" alt="Situation, student gets a bad grade in exam" src="https://github.com/user-attachments/assets/65a8592f-0f3c-4e8c-9dbc-f904057bf612" />
+
