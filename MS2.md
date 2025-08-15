@@ -10,7 +10,7 @@
 
 * [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/JuanRamirez_entrevista_ofertagastronomica2_complete.mp3)
 
-* [Academic Tracking for Students](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Academic%20Tracking%20for%20Students%20(Carlos%20Pe%C3%B1a).m4a)
+* [Academic Tracking for Students (Carlos Peña)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Academic%20Tracking%20for%20Students%20(Carlos%20Pe%C3%B1a).m4a)
 
 ## Interview Summary 
 * [Second Interview About Mental Health and Emotional Crisis Summary](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/Second%20Interview%20Summary%20%20mental%20health%20and%20emotional%20crisis.mp3)
@@ -50,12 +50,12 @@
 | **5 - Discovering promotions or special offers** | The student hopes to find discounts or meal deals near campus. | Checking social media pages of local businesses or spotting posters while walking. | They want to save money, but without a single platform, they often miss out on deals. | The student, restaurant owners posting offers on different channels. |
 
 
-## Academic Tracking for Students
+## Academic Tracking for Students (Carlos Peña)
 
 
 | Situation | What | How | Why | Who |
 |-----------|------|-----|-----|-----|
-|1| | | | |
+|1|The users are planning what courses should they enroll in the next semester.|They look at their past courses, canvas curriculum sheet or excel.|They want to graduate from the degree they are currently involved.|From teenagers to adults. University students come from all over the country and some from abroad.|
 |2| | | | |
 |3| | | | |
 |4| | | | |
