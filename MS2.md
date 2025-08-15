@@ -5,7 +5,7 @@
 3. Interactive map from university.
 4. Academic tracking for students.
 
-# 2. Interviews and structure used for each interview:
+# 2. Interviews and structure:
 This structure should include at least all the questions made in the interviews and the purpose of each question (e.g., get to know the interviewee, get more details of the problem that the person is facing, etc.
 
 *  [First Interview About Mental Health and Emotional Crisis](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-mental-health-and-Emotional-crisis%20(1).mp3)
