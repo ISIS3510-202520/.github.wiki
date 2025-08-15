@@ -27,6 +27,10 @@
 
 * [Academic Tracking for Students (Carlos Peña)](https://github.com/ISIS3510-202520/.github/wiki/MS2#academic-tracking-for-students-carlos-pe%C3%B1a)
 
+# Journey Maps
+
+* 
+
 ## Situations for University Interactive Map
 
 | Situation | What | How | Why | Who |
@@ -93,3 +97,8 @@
 |2|The users are using the Orion platform to determine their advancement on a specific subject.|The users enter manually the tasks and exams, its respective percentage and obtained grade.|Users want to know how much grade they need to approve a subject.|From teenagers to adults. University students come from all over the country and some from abroad.|
 |3|The users want to know their missing tasks to finish their degree.|They are using CAPP tool in BANNER university platform.|It is the only tool that allows a student to track its degree progress. From subjects coursed to requisites to graduate.|From teenagers to adults. University students come from all over the country and some from abroad.|
 |4|The users are changing the curriculum plan and want to know how would their new degree path would look like.|They just think of it, and maybe do some doodles in a Cavas board.|Maybe they failed a subject, or they couldnt enroll on a specific course.|From teenagers to adults. University students come from all over the country and some from abroad.|
+
+
+## Journey map: student gets a bad grade in exam
+
+<img width="2434" height="1230" alt="Situation, student gets a bad grade in exam" src="https://github.com/user-attachments/assets/b32d0c48-27b9-413e-9af4-1f3b8d2ea74b" />
