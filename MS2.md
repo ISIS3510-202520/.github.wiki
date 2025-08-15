@@ -65,7 +65,7 @@
 
 
 
-##  Second Situations for Mental Health and Emotional Crisis
+##  Second Situations for Mental Health and Emotional Crisis (Andrea Rodriguez)
 | Situation | What | How | Why | Who |
 |-----------|------|-----|-----|-----|
 | 1 | The students are sitting in a classroom waiting to present something important. | They look stressed; the students are tired, stressed, and anxious. | This is the last work of the semester and the most important of all. | A twenty-year-old man who is trying to calm down before the presentation starts. He looks stressed, anxious, and overwhelmed. |
