@@ -13,6 +13,9 @@
 * [Academic Tracking for Students (Carlos Peña)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Academic%20Tracking%20for%20Students%20(Carlos%20Pe%C3%B1a).m4a)
 
 # Interviews Summary
+
+* [First Interview About Mental Health and Emotional Crisis](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview%20Summary%20Dealing%20with%20mental%20Health%20and%20Emotional%20Crisis.mp4)
+
 * [Second Interview About Mental Health and Emotional Crisis Summary](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/Second%20Interview%20Summary%20%20mental%20health%20and%20emotional%20crisis.mp3)
 
 * [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/JuanRamirez_entrevista_ofertagastronomica2_resumen.mp3)
