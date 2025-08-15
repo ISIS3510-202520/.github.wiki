@@ -20,6 +20,20 @@ This structure should include at least all the questions made in the interviews 
 
 * [Academic Tracking for Students (Carlos Peña)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Academic%20Tracking%20for%20Students%20(Carlos%20Pe%C3%B1a).m4a)
 
+|Interview questions|Purpose|
+|---|---|
+|Do you consent to participate in this interview and to have your voice recorded?|Get consent to interview.|
+|Can you tell me a little about yourself, your program and current semester?|Get to know the interviewee.|
+|How do you usually keep track of your academic progress during the semester?|Get to know if the project is relevant.|
+|Have you ever used Excel or similar tools to track your grades? Can you describe how?|Check for usage of tools to track grades, if manual or tedious.|
+|Do you use the Orión platform’s academic calculators? How was your experience with them?|Check the usage of grade calculators and students' experience with it.|
+|Have you checked your degree progress in CAPP? How easy or difficult was it to interpret the results?|Validate that the CAPP degree progress tool by the university is of little help to students.|
+|If you could design the perfect academic tracking tool, what features would it have?|Obtain valuable feedback from students about what they want and need.|
+|How important is it for you to have a clear and updated view of both your semester performance and overall degree progress?|Obtain valuable information about how those needs need to be fulfilled.|
+|Can you share a moment when having clearer academic tracking would have made a difference in your decisions?|Obtain information on how a tool to track academic progress could help students at university.|
+|Is there anything else you’d like to add about your experience with academic tracking at the university?|Search for anything that might be left out of the questions done during the interview.|
+
+
 # 3. Interviews Summary:
 
 * [First Interview About Mental Health and Emotional Crisis](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview%20Summary%20Dealing%20with%20mental%20Health%20and%20Emotional%20Crisis.mp4)
