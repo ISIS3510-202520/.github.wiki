@@ -5,11 +5,8 @@
 3. Interactive map from university.
 4. Academic tracking for students.
 
-# 2. Interview structure used for each interview:
+# 2. Interviews and structure used for each interview:
 This structure should include at least all the questions made in the interviews and the purpose of each question (e.g., get to know the interviewee, get more details of the problem that the person is facing, etc.
-
-
-# Interviews
 
 *  [First Interview About Mental Health and Emotional Crisis](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-mental-health-and-Emotional-crisis%20(1).mp3)
 
@@ -23,7 +20,7 @@ This structure should include at least all the questions made in the interviews 
 
 * [Academic Tracking for Students (Carlos Peña)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Academic%20Tracking%20for%20Students%20(Carlos%20Pe%C3%B1a).m4a)
 
-# Interviews Summary
+# 3. Interviews Summary:
 
 * [First Interview About Mental Health and Emotional Crisis](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview%20Summary%20Dealing%20with%20mental%20Health%20and%20Emotional%20Crisis.mp4)
 
@@ -33,14 +30,7 @@ This structure should include at least all the questions made in the interviews 
 
 * [University interactive map summary](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/university%20interactive%20map%20summary.m4a)
 
-
-# Identified Situations - Interview insights
-
-* [Academic Tracking for Students (Carlos Peña)](https://github.com/ISIS3510-202520/.github/wiki/MS2#academic-tracking-for-students-carlos-pe%C3%B1a)
-
-# Journey Maps
-
-* [Journey map 1: student gets a bad grade in exam](https://github.com/ISIS3510-202520/.github/wiki/MS2#journey-map-student-gets-a-bad-grade-in-exam)
+# 4. Identified Situations For Each Interview:
 
 ## Situations for University Interactive Map
 
@@ -58,27 +48,6 @@ This structure should include at least all the questions made in the interviews 
 | 2 | The user has just finished a phone call with her boyfriend that turned into a big argument. She’s sitting still, holding her phone, staring at the screen without typing anything. | She’s about to cry; her eyes are red, and her tears are about to fall. Her chest feels heavy, and she keeps unlocking her phone as if wanting to text him, but then stops. She can’t focus on anything, not even the study materials for tomorrow’s important exam. | She’s alone and overwhelmed. Talking to someone might help, but she knows it could take a lot of time. The songs in her playlist remind her of him, making her even more upset. When she searches online for help, she finds too many options and doesn’t know which ones are actually useful,she doesn’t want to waste time on content that’s just nice quotes without real solutions. She needs something fast and effective to calm down. | A young woman in a seven-month relationship, deeply in love with her boyfriend. She values her relationship a lot but is also committed to maintaining good grades. |
 | 3 | The user is lying on his bed, holding his phone, scrolling through ideas about personal growth. It’s summer vacation, and he hasn’t been doing any activities since he broke up with his girlfriend two months ago. | He feels motivated to change his lifestyle and is scrolling through his phone looking for ideas to improve his mental health. | He knows from past experience that he can get discouraged quickly, and once classes begin, he won’t have as much free time. He wants a way to stay constant with his habits so the changes actually last.| A young man, calm and reflective, with good emotional self-control.|
 | 4 | The user is walking through the university hallways on a gray, cloudy day. His head is slightly down, and he avoids eye contact with anyone passing by. His steps are slow, and he keeps his hands in his pockets. | He feels uncomfortable pressure in his chest that makes it hard to concentrate. He’s quiet and doesn’t show much expression on his face. His eyes are fixed forward, but he doesn’t seem to be paying attention to where he’s going. | He’s not sure if what he feels is loneliness, because he doesn’t have friends, or guilt, since talking to people feels very hard for him. He just wants the pressure to go away, but he has never been taught emotional selfawareness tools, so he doesn’t know where to start. | A young man, university student, shy but humble, and very hard on himself. |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ##  Second Situations for Mental Health and Emotional Crisis (Andrea Rodriguez)
 | Situation | What | How | Why | Who |
@@ -109,8 +78,21 @@ This structure should include at least all the questions made in the interviews 
 |3|The users want to know their missing tasks to finish their degree.|They are using CAPP tool in BANNER university platform.|It is the only tool that allows a student to track its degree progress. From subjects coursed to requisites to graduate.|From teenagers to adults. University students come from all over the country and some from abroad.|
 |4|The users are changing the curriculum plan and want to know how would their new degree path would look like.|They just think of it, and maybe do some doodles in a Cavas board.|Maybe they failed a subject, or they couldnt enroll on a specific course.|From teenagers to adults. University students come from all over the country and some from abroad.|
 
+# 5. Journey Maps:
 
-## Journey map: student gets a bad grade in exam
+## Journey map 1: student gets a bad grade in exam
 
 <img width="1217" height="615" alt="Situation, student gets a bad grade in exam" src="https://github.com/user-attachments/assets/65a8592f-0f3c-4e8c-9dbc-f904057bf612" />
 
+## Journey map 2: 
+
+#TODO
+
+
+# 6. Describe the performed brainstorming proces:
+
+#TODO
+
+# 7. Video and  solution prototype:
+
+#TODO
