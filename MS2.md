@@ -14,28 +14,6 @@ This structure should include at least all the questions made in the interviews 
 
 *  [First Interview About University Gastronomic Offer](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-university-gastronomic-offer.mp4)
 
-| Interview Questions | Purpose |
-|----------------------|---------|
-| **General experience and habits** | |
-| How often do you eat or drink something on or near campus? | Understand frequency and routine eating habits of the interviewee. |
-| Which types of places do you usually go to for breakfast, lunch, or snacks? | Identify preferences for food types and eating locations. |
-| Do you usually try new places or stick to the same ones? Why? | Explore openness to novelty versus reliance on habit; uncover motivations. |
-| **Knowledge of the gastronomic offer** | |
-| How do you usually find out about new food places around the university? | Learn about current information sources and discovery methods. |
-| Are you aware of all the restaurants, cafés, and snack bars available on campus? | Gauge awareness of the gastronomic offer’s completeness. |
-| Do you feel it is easy or difficult to discover new eating options? Why? | Identify challenges and barriers in accessing variety. |
-| **Perceived gaps and problems** | |
-| Do you think there should be a single place (online or physical) that lists all the food options near campus? | Test the perceived need for centralization of information. |
-| Have you ever wanted to try a new place but didn’t know where it was or what it offered? | Detect frustrations caused by lack of clear information. |
-| Do you think the current lack of a centralized guide limits your choices? | Understand whether the absence of a directory impacts decisions. |
-| **Communication and advertising** | |
-| How effective do you think word-of-mouth is compared to online advertising in discovering new places? | Compare traditional vs. digital influence on choices. |
-| Have you ever been convinced to try a place because of a friend’s recommendation? | Measure the impact of personal networks on decision-making. |
-| Do you follow any food businesses from the university area on social media? Why or why not? | Explore engagement with digital marketing channels. |
-| **Potential improvements** | |
-| What features would you like to see in a platform that shows all the food places around the university? | Gather user expectations for a solution. |
-| Would you be interested in promotions, reviews, or menus being included in such a platform? | Validate desired functionalities and added value. |
-| How likely would you be to use an app or website for discovering and comparing food places on campus? | Assess adoption potential and user willingness. |
 
 
 *  [First Interview About University Interactive Map](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interactive-university-map-interview%20(Esteban%20Benavides).mp3)
