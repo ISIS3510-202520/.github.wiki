@@ -60,7 +60,7 @@ This structure should include at least all the questions made in the interviews 
 
 * [Second Interview About Mental Health and Emotional Crisis Summary (Andrea Rodriguez)](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/Second%20Interview%20Summary%20%20mental%20health%20and%20emotional%20crisis.mp3)
 
-* [First Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-gastronomic-summary-Juan-Niebles.mp3)
+* [First Gastronomic Offer Interview (Juan Niebles)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-gastronomic-summary-Juan-Niebles.mp3)
 
 * [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/JuanRamirez_entrevista_ofertagastronomica2_resumen.mp3)
 
