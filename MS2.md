@@ -191,4 +191,5 @@ Our brainstorming process consisted of first writing down features or ideas that
 
 # 7. Video and  solution prototype:
 
-#TODO
+* Video: https://youtu.be/8g8B2HVmQKE
+* Solution prototype: https://www.figma.com/proto/eNr03Pbl40BiTc9W02cW0x/Untitled?node-id=21-9976&p=f&t=uWNzi0IrRaKc8SHk-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=21%3A9976&show-proto-sidebar=1
