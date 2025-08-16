@@ -16,6 +16,7 @@ This structure should include at least all the questions made in the interviews 
 
 | Interview Question | Purpose |
 |--------------------|---------|
+|Do you consent to participate in this interview and to have your voice recorded?|Get consent to interview.|
 | How often do you eat or drink something on or near campus? | General curiosity open question for understanding frequency of engagement with campus food options. |
 | Which types of places do you usually go to for breakfast, lunch, or snacks? | General curiosity open question for identifying the types of establishments most used by students. |
 | Do you usually try new places or stick to the same ones? Why? | Focused curiosity open question for learning about habits regarding variety versus routine. |
