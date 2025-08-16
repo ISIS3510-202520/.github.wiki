@@ -175,7 +175,7 @@ This structure should include at least all the questions made in the interviews 
 
 # 6. Describe the performed brainstorming proces:
 
-#TODO
+Our brainstorming process consisted of first writing down features or ideas that we had about each of the possible topics, these ideas were written down on a document. Later on we got together during a meeting, where we started discussing the ideas for each of the topics, asking questions like what should the app be able to do, what could be useful and how should the user interact with it. After going through each topic, discussing all the ideas that had come up we ended up voting on what topic each one found more interesting and which one had the best ideas. After voting we ended up deciding on a psychology and mental health oriented app.
 
 # 7. Video and  solution prototype:
 
