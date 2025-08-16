@@ -12,7 +12,7 @@ This structure should include at least all the questions made in the interviews 
 
 * [Second Interview About Mental Health and Emotional Crisis (Andrea Rodriguez)](https://github.com/ISIS3510-202520/.github/blob/1992c0241a7217d830d6277ae5c27a2f2a0acf15/S1/MS2/Second%20Mental%20Health%20interview.mp3)
 
-*  [First Interview About University Gastronomic Offer](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-university-gastronomic-offer.mp4)
+*  [First Interview About University Gastronomic Offer (Juan Niebles)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-university-gastronomic-offer.mp4)
 
 | Interview Question | Purpose |
 |--------------------|---------|
