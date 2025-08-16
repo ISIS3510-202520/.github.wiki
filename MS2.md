@@ -95,11 +95,11 @@ This structure should include at least all the questions made in the interviews 
 
 * [First Interview About Mental Health and Emotional Crisis](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview%20Summary%20Dealing%20with%20mental%20Health%20and%20Emotional%20Crisis.mp4)
 
-* [Second Interview About Mental Health and Emotional Crisis Summary (Andrea Rodriguez)](S1/MS2/Second Interview Summary  mental health and emotional crisis(Andrea Rodriguez).mp3)
+* [Second Interview About Mental Health and Emotional Crisis (Andrea Rodriguez)](https://github.com/ISIS3510-202520/.github/blob/95b54d1a4ec30af45d738240dfd5099fea7968e2/S1/MS2/Second%20Mental%20Health%20interview(Andrea%20Rodriguez).mp3)
 
 * [First Gastronomic Offer Interview (Juan Niebles)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-gastronomic-summary-Juan-Niebles.mp3)
 
-* [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Second%20entrevista%20ofertagastronomica%20-%20resumen%20(JuanRamirez).mp3)
+* [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/Second_entrevista_ofertagastronomica_resumen%20%28JuanRamirez%29.mp3)
 
 * [University interactive map summary (Esteban Benavides)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/university%20interactive%20map%20summary%20(Esteban%20Benavides).m4a)
 
