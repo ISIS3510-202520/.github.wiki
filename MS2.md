@@ -73,7 +73,7 @@ This structure should include at least all the questions made in the interviews 
 | Is the issue of navigating university an issue only for you or do you think it happens to everyone?|  This questions help get a view of how big does he think the problem is, and if it affects other people apart from him (opinion) |
 
 
-* [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Second%20entrevista%20ofertagastronomica%20(Juan%20Ramirez).mp3)
+* [Second Gastronomic Offer Interview (Juan Ramírez)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Second%20entrevista%20ofertagastronomica%20(Juan%20Ramirez).mp3)
 
 * [Academic Tracking for Students (Carlos Peña)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Academic%20Tracking%20for%20Students%20(Carlos%20Pe%C3%B1a).m4a)
 
@@ -99,7 +99,7 @@ This structure should include at least all the questions made in the interviews 
 
 * [First Gastronomic Offer Interview (Juan Niebles)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-gastronomic-summary-Juan-Niebles.mp3)
 
-* [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/Second_entrevista_ofertagastronomica_resumen%20%28JuanRamirez%29.mp3)
+* [Second Gastronomic Offer Interview (Juan Ramírez)](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/Second_entrevista_ofertagastronomica_resumen%20%28JuanRamirez%29.mp3)
 
 * [University interactive map summary (Esteban Benavides)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/university%20interactive%20map%20summary%20(Esteban%20Benavides).m4a)
 
