@@ -29,7 +29,7 @@ This structure should include at least all the questions made in the interviews 
 |What design or format would make you feel comfortable using the app during a crisis?|To get insights on how to design the front end of our solution.|
 
 
-* [Second Interview About Mental Health and Emotional Crisis (Andrea Rodriguez)](https://github.com/ISIS3510-202520/.github/blob/95b54d1a4ec30af45d738240dfd5099fea7968e2/S1/MS2/Second%20Mental%20Health%20interview(Andrea%20Rodriguez).mp3)
+* [Second Interview About Mental Health and Emotional Crisis] (Andrea Rodriguez)](https://github.com/ISIS3510-202520/.github/blob/95b54d1a4ec30af45d738240dfd5099fea7968e2/S1/MS2/Second%20Mental%20Health%20interview(Andrea%20Rodriguez).mp3)
 
 **Same Questions as the first Interview**
 
