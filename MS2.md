@@ -9,6 +9,9 @@
 This structure should include at least all the questions made in the interviews and the purpose of each question (e.g., get to know the interviewee, get more details of the problem that the person is facing, etc.
 
 *  [First Interview About Mental Health and Emotional Crisis (Sara Rozo)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-mental-health-and-Emotional-crisis%20(1).mp3)
+
+| Interview Question | Purpose |
+|--------------------|---------|
 |How important is improving your mental health for you? Why?|To know if mental health is a priority for the user, because if it isn’t, then it is likely he/she will not be interested in any app about the topic.|
 |How much time do you spend working on improving your mental health?|This question gives us insight into whether people really have time to invest in their mental health.|
 |How do you usually work on your mental health?|This question gives us insight into whether the user really knows how to take care of their mental health. It also gives us ideas about the features the product might need.|
