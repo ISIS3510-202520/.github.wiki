@@ -36,6 +36,22 @@ This structure should include at least all the questions made in the interviews 
 
 *  [First Interview About University Interactive Map](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interactive-university-map-interview%20(Esteban%20Benavides).mp3)
 
+| Interview Question | Purpose |
+|--------------------|---------|
+|Do you consent to participate in this interview and to have your voice recorded?|Get consent to interview.|
+| Can i get your name and what youre is studying? | To get basic information about who is getting interviewed.|
+| How long has he been at campus |In order to get more basic information on who is getting interviewed.|
+|Do you remember your first days or week at university? How did he feel? |  Useful to get the emotions he felt during that period of time, since navigating university is mostly an issue for new students.|
+| During those first days or week, when you had a class how did you find the building where you had to go?, or what happened when you tried to find a building you didn't know? | A broad question that can get information on how he felt, and what alternatives or tools did he use to find buildings, can also give information on whether finding a building was actually an issue for him.|
+| Have you ever been late to a class because you didn't know where a classroom was located? | A more focused question to determine if not knowing how to navigate through university had other consequences than just feeling lost.|
+| What tools or methods do you use to find a place at university | This question can help get a feel for what tools do students use and if those tools are actually useful.|
+| How efficient were these tools or the information you got? | nformation on the effectiveness of the tools available to him|
+| Most frustrating thing about finding his way around campus? |  To understand what are some pain points and what makes navigating campus an issue.|
+| If you could magically improve something about moving around campus, what would it be?  | In order to see what are things that he thinks would solve the issue, so it can be tackled later on in one of the apps features. |
+|Apart from locating classrooms and buildings, are there other location related challenges?  | This question helps to see if the issue of navigating campus is only limited to buildings and classrooms, or if there are other places that are hard to find.|
+| Is the issue of navigating university an issue only for you or do you think it happens to everyone?|  This questions help get a view of how big does he think the problem is, and if it affects other people apart from him (opinion) |
+
+
 * [Second Gastronomic Offer Interview](https://github.com/ISIS3510-202520/.github/blob/7c5cb7296dcd03f089317e8e4829fd4f12d5519e/S1/MS2/JuanRamirez_entrevista_ofertagastronomica2_complete.mp3)
 
 * [Academic Tracking for Students (Carlos Peña)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Academic%20Tracking%20for%20Students%20(Carlos%20Pe%C3%B1a).m4a)
