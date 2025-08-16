@@ -75,6 +75,18 @@ This structure should include at least all the questions made in the interviews 
 
 * [Second Gastronomic Offer Interview (Juan Ramírez)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Second%20entrevista%20ofertagastronomica%20(Juan%20Ramirez).mp3)
 
+|Interview questions|Purpose|
+---|---
+**Think about the best experience you’ve had in a restaurant inside or outside the university. What made it special? How could we bring something like that to the university area?** | Identify distinctive and memorable elements in the dining experience that could inspire solutions for the university context.
+**When you choose where to eat, what is the most important factor for you at that moment (speed, price, taste, atmosphere, or company)?** | Prioritize the user’s decision-making criteria to focus the solution on the factors that most influence their choice.
+**Imagine that tomorrow a perfect system appears to help you discover all the food places near the university. How would it work? What would it need to show you for you to use it every day?** | Gather expectations and key features that an ideal system should include to ensure frequent use.
+**If you could receive gastronomic information magically, without apps or search engines, how would you like it to be? (e.g., interactive screens, giant map, QR codes, etc.)** | Explore creative and unconventional ideas that could differentiate the solution and make it more attractive or innovative.
+**What is the most frustrating thing that has happened to you when looking for a place to eat near the university?** | Detect the main pain points that generate dissatisfaction and that the solution should address.
+**Think about a day when you had little time for lunch. How did you decide where to go?** | Understand how the user behaves under time pressure and what characteristics they look for in that scenario.
+**Tell me about an occasion when you wanted to try something new but couldn’t. What stopped you?** | Identify barriers that make it difficult to explore new places (distance, time, lack of information, etc.).
+**Tell me about the last time you ate or drank something near the university. What do you remember from that experience?** | Obtain a recent record of the user’s experience and the positive or negative factors associated with it, to compare with other experiences.
+
+
 * [Academic Tracking for Students (Carlos Peña)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Academic%20Tracking%20for%20Students%20(Carlos%20Pe%C3%B1a).m4a)
 
 |Interview questions|Purpose|
