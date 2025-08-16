@@ -34,7 +34,7 @@ This structure should include at least all the questions made in the interviews 
 | How likely would you be to use an app or website for discovering and comparing food places on campus? | Confrontational curiosity closed question for measure potential of a proposed solution. |
 
 
-*  [First Interview About University Interactive Map](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interactive-university-map-interview%20(Esteban%20Benavides).mp3)
+*  [First Interview About University Interactive Map(Esteban Benavides)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interactive-university-map-interview%20(Esteban%20Benavides).mp3)
 
 | Interview Question | Purpose |
 |--------------------|---------|
