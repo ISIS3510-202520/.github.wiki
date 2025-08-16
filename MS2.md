@@ -73,6 +73,15 @@ This structure should include at least all the questions made in the interviews 
 | 3 | A family has just received the news that a close family member has passed away. | They look like they are suffering because they don't know what to do or how to feel. | The emotions they are feeling seem too strong, and they don’t know how to react. | A teenage boy is sitting on a cold sofa, sick. He looks tired, sad, and shocked. |
 | 4 | A library full of students during final exams. | They look stressed because they have been there all day and everybody is focused on their laptops. | The library is full of students, and everyone there feels grumpy, tired, and stressed. | A twenty-year-old man who is stressed, using headphones to try to concentrate, but looks unmotivated, resigned, and sad. |
 
+## First Situations for University Gastronomic Offer (Juan Niebles)
+| Situation   | What                                                                 | How                                                                 | Why                                                                                   | Who                                                                 |
+|-------------|----------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------------------------------------------|---------------------------------------------------------------------|
+| Situation 1 | The interviewee eats on or near campus almost every day, mainly lunch.| He goes to familiar fast-food places, especially a Mexican one he likes. | It’s convenient, fits his schedule, and he already knows what to expect.              | University student, male, early 20s, casual eater with consistent habits. |
+| Situation 2 | He rarely changes restaurants because he doesn’t know other options. | Finds out about new places mainly through Instagram, but this is rare. | There’s no centralized source of information about food options on or near campus.    | University student, male, early 20s, casual eater with consistent habits. |
+| Situation 3 | Finds it hard to explore or try new food spots.                       | Time to eat is short, so he doesn’t wander looking for options.      | Tight schedule, lack of quick access to updated info, prefers efficiency.             | University student, male, early 20s, casual eater with consistent habits. |
+| Situation 4 | Strongly supports a single guide for food places.                     | Wants features like location, price range, reviews, promotions, menus. | Believes it would save time, increase variety, and help in decision-making.           | University student, male, early 20s, casual eater with consistent habits. |
+
+
 ## Second Situations for University Gastronomic Offer (Juan Ramírez)
 
 | Situation | What | How | Why | Who |
