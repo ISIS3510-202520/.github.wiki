@@ -9,6 +9,22 @@
 This structure should include at least all the questions made in the interviews and the purpose of each question (e.g., get to know the interviewee, get more details of the problem that the person is facing, etc.
 
 *  [First Interview About Mental Health and Emotional Crisis (Sara Rozo)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-mental-health-and-Emotional-crisis%20(1).mp3)
+|How important is improving your mental health for you? Why?|To know if mental health is a priority for the user, because if it isn’t, then it is likely he/she will not be interested in any app about the topic.|
+|How much time do you spend working on improving your mental health?|This question gives us insight into whether people really have time to invest in their mental health.|
+|How do you usually work on your mental health?|This question gives us insight into whether the user really knows how to take care of their mental health. It also gives us ideas about the features the product might need.|
+|Have you ever experienced an emotional crisis? How often?|We want our product to be helpful for managing emotional crises; therefore, it is important to analyze if the function would really be used and how often.|
+|What situations usually lead you to feel an emotional crisis?|Going further into the causes of the problem allows us to understand if they can be prevented.|
+|Have you ever felt these emotions but didn’t have the resources to manage them?|We believe that many times people are not in an optimal context that allows them to manage their emotional crisis correctly. That is why we think an app could be a useful tool in those moments because of its discretion. We want to corroborate this hypothesis.|
+|What techniques do you use when you have an emotional crisis? Do you think they are effective?|This question gives us insight into whether the user really knows how to deal with an emotional crisis. It also gives us ideas about the features the product might have.|
+|Do you usually try new methods to improve your mental health or deal with emotional crises, or do you prefer to stick with what you are familiar with?|We want to know if people are open to using apps and technology to manage their mental health, as well as new techniques that they probably don’t know. This question lets us learn more about the background of the potential user.|
+|Do you think it’s easy to find resources that adapt to your needs in both cases (mental health and dealing with emotional crises)? Why?|This question allows us to know what the real problem is that is not being addressed by the apps in the market.|
+|Which emotional and personal wellness/growth apps do you use or know about?|To know the most common apps in the market.|
+|If you have used them, what do you like and dislike about them? If you haven’t used them, why not?|To identify which features are and aren’t working, so our solution can address them.|
+|What motivates you to use an emotional and personal wellness/growth app?|To understand the willingness of the user to use apps for receiving help with their mental health.|
+|If there were an app that summed up all the resources you need to improve your mental health, what features would you like it to have?|To identify the needs of the user.|
+|What type of resources are most useful for you (visual, audio, or written)?|This helps us know which type of material should be dominant in our product.|
+|What design or format would make you feel comfortable using the app during a crisis?|To get insights on how to design the front end of our solution.|
+
 
 * [Second Interview About Mental Health and Emotional Crisis (Andrea Rodriguez)](https://github.com/ISIS3510-202520/.github/blob/1992c0241a7217d830d6277ae5c27a2f2a0acf15/S1/MS2/Second%20Mental%20Health%20interview.mp3)
 
