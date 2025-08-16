@@ -115,7 +115,7 @@ This structure should include at least all the questions made in the interviews 
 
 * [University interactive map summary (Esteban Benavides)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/university%20interactive%20map%20summary%20(Esteban%20Benavides).m4a)
 
-* [Academic Tracking for Students - Summery (Carlos Peña)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Academic%20Tracking%20for%20Students%20-%20Summary%20(Carlos%20Pe%C3%B1a).m4a)
+* [Academic Tracking for Students - Summary (Carlos Peña)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Academic%20Tracking%20for%20Students%20-%20Summary%20(Carlos%20Pe%C3%B1a).m4a)
 
 # 4. Identified Situations For Each Interview:
 
