@@ -105,7 +105,7 @@ This structure should include at least all the questions made in the interviews 
 
 # 3. Interviews Summary:
 
-* [First Interview About Mental Health and Emotional Crisis](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/First%20Interview%20Summary%20with%20mental%20Health%20and%20Emotional%20Crisis%20(Sara%20Rozo).mp4)
+* [First Interview About Mental Health and Emotional Crisis (Sara Rozo)](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/First%20Interview%20Summary%20with%20mental%20Health%20and%20Emotional%20Crisis%20(Sara%20Rozo).mp4)
 
 * [Second Interview About Mental Health and Emotional Crisis (Andrea Rodriguez)](https://github.com/ISIS3510-202520/.github/blob/95b54d1a4ec30af45d738240dfd5099fea7968e2/S1/MS2/Second%20Interview%20Summary%20%20mental%20health%20and%20emotional%20crisis(Andrea%20Rodriguez).mp3)
 
