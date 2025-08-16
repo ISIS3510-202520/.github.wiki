@@ -14,6 +14,23 @@ This structure should include at least all the questions made in the interviews 
 
 *  [First Interview About University Gastronomic Offer](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interview-university-gastronomic-offer.mp4)
 
+| Interview Question | Purpose |
+|--------------------|---------|
+| How often do you eat or drink something on or near campus? | General curiosity open question for understanding frequency of engagement with campus food options. |
+| Which types of places do you usually go to for breakfast, lunch, or snacks? | General curiosity open question for identifying the types of establishments most used by students. |
+| Do you usually try new places or stick to the same ones? Why? | Focused curiosity open question for learning about habits regarding variety versus routine. |
+| How do you usually find out about new food places around the university? | General curiosity open question for exploring discovery methods and awareness channels. |
+| Are you aware of all the restaurants, cafés, and snack bars available on campus? | General curiosity closed question for checking knowledge of the full gastronomic offer. |
+| Do you feel it is easy or difficult to discover new eating options? Why? | Focused curiosity open question for understanding perceived barriers to food discovery. |
+| Do you think there should be a single place (online or physical) that lists all the food options near campus? | Confrontational curiosity closed question for assessing perceived value of a centralized solution. |
+| Have you ever wanted to try a new place but didn’t know where it was or what it offered? | Focused curiosity open question for identifying personal experiences with information gaps. |
+| Do you think the current lack of a centralized guide limits your choices? | Confrontational curiosity closed question for testing the hypothesis about limited diversity of choices. |
+| How effective do you think word-of-mouth is compared to online advertising in discovering new places? | General curiosity open question for comparing perceptions of communication methods. |
+| Have you ever been convinced to try a place because of a friend’s recommendation? | Focused curiosity closed question for validating the influence of social proof. |
+| Do you follow any food businesses from the university area on social media? Why or why not? | Focused curiosity open question for understanding online engagement with local businesses. |
+| What features would you like to see in a platform that shows all the food places around the university? | General curiosity open question for collecting ideas for platform design. |
+| Would you be interested in promotions, reviews, or menus being included in such a platform? | Confrontational curiosity closed question for identifying desired value-added features. |
+| How likely would you be to use an app or website for discovering and comparing food places on campus? | Confrontational curiosity closed question for measure potential of a proposed solution. |
 
 
 *  [First Interview About University Interactive Map](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS2/Interactive-university-map-interview%20(Esteban%20Benavides).mp3)
