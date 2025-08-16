@@ -48,7 +48,7 @@ This structure should include at least all the questions made in the interviews 
 
 # 4. Identified Situations For Each Interview:
 
-## Situations for University Interactive Map
+## Situations for University Interactive Map (Esteban Benavides)
 
 | Situation | What | How | Why | Who |
 |-----------|------|-----|-----|-----|
@@ -76,10 +76,10 @@ This structure should include at least all the questions made in the interviews 
 ## First Situations for University Gastronomic Offer (Juan Niebles)
 | Situation   | What                                                                 | How                                                                 | Why                                                                                   | Who                                                                 |
 |-------------|----------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------------------------------------------|---------------------------------------------------------------------|
-| Situation 1 | The interviewee eats on or near campus almost every day, mainly lunch.| He goes to familiar fast-food places, especially a Mexican one he likes. | It’s convenient, fits his schedule, and he already knows what to expect.              | University student, male, early 20s, casual eater with consistent habits. |
-| Situation 2 | He rarely changes restaurants because he doesn’t know other options. | Finds out about new places mainly through Instagram, but this is rare. | There’s no centralized source of information about food options on or near campus.    | University student, male, early 20s, casual eater with consistent habits. |
-| Situation 3 | Finds it hard to explore or try new food spots.                       | Time to eat is short, so he doesn’t wander looking for options.      | Tight schedule, lack of quick access to updated info, prefers efficiency.             | University student, male, early 20s, casual eater with consistent habits. |
-| Situation 4 | Strongly supports a single guide for food places.                     | Wants features like location, price range, reviews, promotions, menus. | Believes it would save time, increase variety, and help in decision-making.           | University student, male, early 20s, casual eater with consistent habits. |
+| 1 | The interviewee eats on or near campus almost every day, mainly lunch.| He goes to familiar fast-food places, especially a Mexican one he likes. | It’s convenient, fits his schedule, and he already knows what to expect.              | University student, male, early 20s, casual eater with consistent habits. |
+| 2 | He rarely changes restaurants because he doesn’t know other options. | Finds out about new places mainly through Instagram, but this is rare. | There’s no centralized source of information about food options on or near campus.    | University student, male, early 20s, casual eater with consistent habits. |
+| 3 | Finds it hard to explore or try new food spots.                       | Time to eat is short, so he doesn’t wander looking for options.      | Tight schedule, lack of quick access to updated info, prefers efficiency.             | University student, male, early 20s, casual eater with consistent habits. |
+| 4 | Strongly supports a single guide for food places.                     | Wants features like location, price range, reviews, promotions, menus. | Believes it would save time, increase variety, and help in decision-making.           | University student, male, early 20s, casual eater with consistent habits. |
 
 
 ## Second Situations for University Gastronomic Offer (Juan Ramírez)
