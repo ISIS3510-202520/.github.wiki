@@ -178,7 +178,8 @@ This structure should include at least all the questions made in the interviews 
 
 ## Journey map 1: student gets a bad grade in exam
 
-<img width="1217" height="615" alt="Situation, student gets a bad grade in exam" src="https://github.com/user-attachments/assets/65a8592f-0f3c-4e8c-9dbc-f904057bf612" />
+![Whiteboard](https://github.com/user-attachments/assets/6cc2a993-e83b-4cca-8ce5-db574df4aea5)
+
 
 ## Journey map 2: Students gets hungry and doesnt have much time
 
