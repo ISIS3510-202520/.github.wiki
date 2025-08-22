@@ -23,3 +23,15 @@
 ## Empathy map 5
 <img alt="Empathy map 5" src="https://github.com/user-attachments/assets/582f70bb-f10a-44b9-a507-16f7774ccbbd" />
 
+# 4. Personas 
+#TODO: identify YX personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course.
+
+## Persona 1
+
+## Persona 2
+
+## Persona 3
+
+# 5. Solution for the problem we have selected
+#TODO: You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
+
