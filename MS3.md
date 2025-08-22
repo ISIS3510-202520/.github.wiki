@@ -2,6 +2,11 @@
 
 The brainstorming process for this MS derives from previous brainstorming process that was done during the last MS. During the last MS we made a general brainstorm, generating ideas about all the possible problems before actually deciding on the current one. After this first brainstorming, we did a new one, focusing only on ideas for the problem we decided on. For this process, we got together on a Zoom call and started discussing what each one believed would be good, useful or fun features for the app, and we would write down each idea on a word document, which we would later use to decide what features would actually be implemented. In the following images we can see the result of the brainstorm, where we listed all the features that were proposed and discussed during the call, without discarding any idea since in this phase all ideas should be included. Only later on, in the decision process, would we begin to discard ideas.
 
+<img width="575" height="392" alt="image" src="https://github.com/user-attachments/assets/19576964-f781-4412-a680-df72c31ab5a2" />
+<img width="520" height="403" alt="image" src="https://github.com/user-attachments/assets/6ece08d3-ddf3-4cc3-8105-137831ac6afe" />
+<img width="705" height="449" alt="image" src="https://github.com/user-attachments/assets/77866c99-e000-4f99-a7e9-5d1772b5ef9d" />
+
+
 
 # 2. The decision process 
 #TODO: Based on what you have learned to select one idea (i.e., converge and divergence strategies). Include the process that you used to choose the idea for the semester. It must be clear that you used one of the techniques taught in class.
