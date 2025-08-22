@@ -1,9 +1,20 @@
 # Empathy maps
 
 Empathy map 1
-<img width="1164" height="664" alt="image" src="https://github.com/user-attachments/assets/b30bf8a9-9ef5-45d4-b309-34774d394133" />
+<img width="4320" height="4682" alt="Empathy map Template_2025-08-22_02-21-24" src="https://github.com/user-attachments/assets/94d9fd66-e26d-4769-b263-198a20d39208" />
 
 ****Empathy Map 2****
 
 * A user who's willing to care about their mental health for personal growth
-![Sees](https://github.com/user-attachments/assets/6c57fdf0-45ab-4b5e-af32-917bfba82868)
+<img width="3490" height="4498" alt="Empathy map Template_2025-08-22_02-07-17" src="https://github.com/user-attachments/assets/2a1d2935-34f3-4709-8739-e972ee67ccce" />
+
+****Empathy Map 3****
+<img width="3767" height="3689" alt="Empathy map Template_2025-08-22_01-24-58" src="https://github.com/user-attachments/assets/66330fdb-9c5c-4c95-91d1-2d2bb96d372d" />
+
+****Empathy Map 4****
+<img width="1144" height="1504" alt="Empathy map 4" src="https://github.com/user-attachments/assets/79cda336-9071-46e3-80e4-040b4b7becf7" />
+
+
+****Empathy Map 5****
+![Angela](https://github.com/user-attachments/assets/582f70bb-f10a-44b9-a507-16f7774ccbbd)
+
