@@ -5,9 +5,10 @@
 #TODO: Based on what you have learned to select one idea (i.e., converge and divergence strategies). Include the process that you used to choose the idea for the semester. It must be clear that you used one of the techniques taught in class.
 
 # 3. Empathy maps
+#TODO: Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course.
 
 ## Empathy map 1
-<img width="4320" height="4682" alt="Empathy map Template_2025-08-22_02-21-24" src="https://github.com/user-attachments/assets/94d9fd66-e26d-4769-b263-198a20d39208" />
+<img alt="Empathy map Template_2025-08-22_02-21-24" src="https://github.com/user-attachments/assets/94d9fd66-e26d-4769-b263-198a20d39208" />
 
 ## Empathy map 2
 
