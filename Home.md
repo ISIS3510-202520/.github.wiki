@@ -12,4 +12,5 @@
 |Juan Manuel Ramírez Sánchez|jm.ramirezs1@uniandes.edu.co|202210298|Kotlin|juanrs10|
 
 # [Sprint 1](https://github.com/ISIS3510-202520/.github/wiki/S1)
-* 
+* [MS2](https://github.com/ISIS3510-202520/.github/wiki/MS2)
+* [MS3](https://github.com/ISIS3510-202520/.github/wiki/MS3)
