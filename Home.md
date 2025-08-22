@@ -1,4 +1,4 @@
-# 🔵 ISIS3510 - Group 31
+# 🔵 ISIS3510 - Group 31 - Wiki!
 
 ## Team members
 
@@ -11,4 +11,5 @@
 |Sara Valentina Rozo Oviedo|s.rozoo@uniandes.edu.co|202124144|Kotlin|srozoo03|
 |Juan Manuel Ramírez Sánchez|jm.ramirezs1@uniandes.edu.co|202210298|Kotlin|juanrs10|
 
-# [S1](https://github.com/ISIS3510-202520/.github/wiki/S1)
+# [Sprint 1](https://github.com/ISIS3510-202520/.github/wiki/S1)
+* 
