@@ -11,7 +11,6 @@
 <img alt="Empathy map 1" src="https://github.com/user-attachments/assets/94d9fd66-e26d-4769-b263-198a20d39208" />
 
 ## Empathy map 2
-
 <img alt="Empathy map 2" src="https://github.com/user-attachments/assets/2a1d2935-34f3-4709-8739-e972ee67ccce" />
 
 ## Empathy map 3
@@ -21,7 +20,8 @@
 <img alt="Empathy map 4" src="https://github.com/user-attachments/assets/79cda336-9071-46e3-80e4-040b4b7becf7" />
 
 ## Empathy map 5
-<img alt="Empathy map 5" src="https://github.com/user-attachments/assets/582f70bb-f10a-44b9-a507-16f7774ccbbd" />
+<img alt="Empathy map 5" src="https://github.com/user-attachments/assets/d34d0226-a6c8-45f0-8bb1-46ab6e135bc5" />
+
 
 # 4. Personas 
 #TODO: identify YX personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course.
