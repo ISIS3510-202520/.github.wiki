@@ -29,7 +29,7 @@ The final ideas are:
 <img alt="Empathy map 3" src="https://github.com/user-attachments/assets/dc3f0e87-04f9-4e83-b46a-dcab0af34bf6" />
 
 ## Empathy map 4
-<img alt="Empathy map 4" src="https://github.com/user-attachments/assets/79cda336-9071-46e3-80e4-040b4b7becf7" />
+<img alt="Empathy map 4" src="https://github.com/user-attachments/assets/ca4c9e5b-42d2-4d57-86ed-cc628718a4cb" />
 
 ## Empathy map 5
 #TODO: Fix
