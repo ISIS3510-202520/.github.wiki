@@ -20,7 +20,7 @@ The final ideas are:
 # 3. Empathy maps
 
 ## Empathy map 1
-<img alt="Empathy map 1" src="https://github.com/user-attachments/assets/94d9fd66-e26d-4769-b263-198a20d39208" />
+<img alt="Empathy map 1" src="https://github.com/user-attachments/assets/26ef3575-7e3d-41d1-a6cb-355f0ce6dcc2" />
 
 ## Empathy map 2
 <img alt="Empathy map 2" src="https://github.com/user-attachments/assets/2a1d2935-34f3-4709-8739-e972ee67ccce" />
