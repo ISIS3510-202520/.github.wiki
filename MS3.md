@@ -4,7 +4,7 @@ The brainstorming process for this MS derives from previous brainstorming proces
 
 <img alt="image" src="https://github.com/user-attachments/assets/ff92e5df-3ba3-491f-8c01-95bc133155a9" />
 
-[Documento](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS3/brainstorming.pdf)
+*[Document here](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS3/brainstorming.pdf)*
 
 
 **Key concepts taught in class used: ideas divergence.**
