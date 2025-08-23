@@ -11,6 +11,9 @@ The brainstorming process for this MS derives from previous brainstorming proces
 # 2. The decision process 
 For selecting specific functionalities for our application, we decided to converge the ideas by **categorizing** them. Firstly, we chose the ones that we think are the **rational choice**. In this category, we have the login and the well-being exercises because they are a must for our application to make sense. We also put the emergency contacts in this category because that feature seems to be feasible and achievable. The second category is **the most likely to delight**. In this category, we put the activity streak and the achievements due to the influence they have on consistency. We also put the summary there because it is really useful to understand the feelings. The third category is **the darling**, which are the ones we like the most as a team: journaling and notifications. The last category is **the long shot**, which is filled by an emotions identifier, which can be really useful in the long term for helping people understand their feelings. Finally, we decided not to implement the other alternatives as they are not in any of the categories we mentioned before.
 
+> [!NOTE]
+> Details of each of the features selected can be found in the last section of this submission (Solution for the problem we have selected)
+
 The final ideas are: 
 
 <img width="244" height="259" alt="image" src="https://github.com/user-attachments/assets/04fea6c3-a203-4fbe-b82a-4610630c2b0b" />
