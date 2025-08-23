@@ -12,7 +12,7 @@ The brainstorming process for this MS derives from previous brainstorming proces
 For selecting specific functionalities for our application, we decided to converge the ideas by **categorizing** them. Firstly, we chose the ones that we think are the **rational choice**. In this category, we have the login and the well-being exercises because they are a must for our application to make sense. We also put the emergency contacts in this category because that feature seems to be feasible and achievable. The second category is **the most likely to delight**. In this category, we put the activity streak and the achievements due to the influence they have on consistency. We also put the summary there because it is really useful to understand the feelings. The third category is **the darling**, which are the ones we like the most as a team: journaling and notifications. The last category is **the long shot**, which is filled by an emotions identifier, which can be really useful in the long term for helping people understand their feelings. Finally, we decided not to implement the other alternatives as they are not in any of the categories we mentioned before.
 
 > [!NOTE]
-> Details of each of the features selected can be found in the last section of this submission (Solution for the problem we have selected)
+> Details of each of the features selected can be found in the last section of this submission ([Solution for the problem we have selected](https://github.com/ISIS3510-202520/.github/wiki/MS3#5-solution-for-the-problem-we-have-selected))
 
 The final ideas are: 
 
@@ -51,5 +51,56 @@ The final ideas are:
 <img alt="image" src="https://github.com/user-attachments/assets/cae4426d-31e1-46f5-a7a3-3231fe9f0d96" />
 
 # 5. Solution for the problem we have selected
-#TODO: You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
 
+The solution addresses the need for **daily emotional support and crisis management** through the following approach:
+- **Self-awareness:** Students log their emotions and reflect on why they feel a certain way.
+- **Engagement:** Gamified features like streaks and achievements motivate consistent use.
+- **Support:** Quick access to exercises and emergency contacts for stressful situations.
+- **Insights:** Summaries generated from journals help users identify emotional patterns over time.
+
+## Features
+
+### 1. Login
+Secure access for each user.  
+- Verified email and password required.
+
+### 2. Journaling
+Encourages emotional self-awareness.  
+- Users select emotions from an interactive list.  
+- Describe the reason behind the feeling in a text box.  
+- Builds a habit of reflection and emotional check-ins.
+
+### 3. Identify Emotions
+Makes recognizing emotions easier and more intuitive.  
+- Uses **colors and shapes** to represent emotions.  
+- Helpful for users who struggle to describe feelings verbally.
+
+### 4. Activity Streak
+Motivates consistency.  
+- Similar to Duolingo, a streak counter tracks daily journal entries.  
+- Missing a day breaks the streak, encouraging regular use.
+
+### 5. Well-being Exercises
+Provides immediate aid tools.  
+- Guided exercises like breathing techniques or short mindfulness activities.  
+- Helps manage stress, anxiety, or crises on the spot.
+
+### 6. Summaries
+Shows emotional patterns and progress.  
+- Uses AI to summarize weekly journal entries.  
+- Example output: “This week, you felt anxious before exams but had two happy days.”  
+- Helps users identify triggers and improvements.
+
+### 7. Emergency Contacts
+Quick access to help when needed.  
+- Includes university counselors and therapists.
+
+### 8. Notifications
+Keeps users engaged and supported.  
+- Reminders to journal or continue streaks.  
+- Encouraging notifications and updates about new achievements.
+
+### 9. Achievements
+Rewards and gamifies the experience.  
+- Unlock badges for milestones (for example: 7-day streak, first entry of happiness).  
+- Creates a sense of progress and motivation.
