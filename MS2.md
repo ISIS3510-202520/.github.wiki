@@ -186,7 +186,7 @@ This structure should include at least all the questions made in the interviews 
 <img width="1451" height="693" alt="image" src="https://github.com/user-attachments/assets/ad0f141b-746f-49e6-99c0-5d9df9fd55b1" />
 
 
-# 6. Describe the performed brainstorming proces:
+# 6. Describe the performed brainstorming process:
 
 Our brainstorming process consisted of first writing down features or ideas that we had about each of the possible topics, these ideas were written down on a document. Later on we got together during a meeting, where we started discussing the ideas for each of the topics, asking questions like what should the app be able to do, what could be useful and how should the user interact with it. After going through each topic, discussing all the ideas that had come up we ended up voting on what topic each one found more interesting and which one had the best ideas. After voting we ended up deciding on a psychology and mental health oriented app.
 
