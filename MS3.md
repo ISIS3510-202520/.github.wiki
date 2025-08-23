@@ -58,7 +58,7 @@ The solution addresses the need for **daily emotional support and crisis managem
 - **Support:** Quick access to exercises and emergency contacts for stressful situations.
 - **Insights:** Summaries generated from journals help users identify emotional patterns over time.
 
-## Features
+## Features that implement the solution:
 
 ### 1. Login
 Secure access for each user.  
