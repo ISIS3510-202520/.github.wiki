@@ -18,7 +18,6 @@ The final ideas are:
 **Key concepts taught in class used: ideas convergence and categorizing.**
 
 # 3. Empathy maps
-#TODO: Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course.
 
 ## Empathy map 1
 <img alt="Empathy map 1" src="https://github.com/user-attachments/assets/94d9fd66-e26d-4769-b263-198a20d39208" />
@@ -33,6 +32,7 @@ The final ideas are:
 <img alt="Empathy map 4" src="https://github.com/user-attachments/assets/79cda336-9071-46e3-80e4-040b4b7becf7" />
 
 ## Empathy map 5
+#TODO: Fix
 <img alt="Empathy map 5" src="https://github.com/user-attachments/assets/d34d0226-a6c8-45f0-8bb1-46ab6e135bc5" />
 
 
