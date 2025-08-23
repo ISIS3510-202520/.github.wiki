@@ -37,12 +37,12 @@ The final ideas are:
 
 
 # 4. Personas 
-#TODO: identify YX personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course.
 
 ## Persona 1
 <img alt="image" src="https://github.com/user-attachments/assets/8ef05b78-3fb1-4c1f-abae-3f6a572628e1" />
 
 ## Persona 2
+<img alt="image" src="https://github.com/user-attachments/assets/bd2004b6-cbc7-4d77-a695-4059de408295" />
 
 ## Persona 3
 
