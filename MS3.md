@@ -8,8 +8,6 @@ The brainstorming process for this MS derives from previous brainstorming proces
 
 **Key concepts taught in class used: ideas divergence and convergence.**
 
-***
-
 **Material used: Journey maps and Situations from [MS2](https://github.com/ISIS3510-202520/.github/wiki/MS2)**
 
 # 2. The decision process 
