@@ -35,8 +35,7 @@ The final ideas are:
 <img alt="Empathy map 4" src="https://github.com/user-attachments/assets/ca4c9e5b-42d2-4d57-86ed-cc628718a4cb" />
 
 ## Empathy map 5
-#TODO: Fix
-<img alt="Empathy map 5" src="https://github.com/user-attachments/assets/d34d0226-a6c8-45f0-8bb1-46ab6e135bc5" />
+<img alt="Empathy map 5" src="https://github.com/user-attachments/assets/7f5e4ae4-3c9a-420f-9e52-89af74cab381" />
 
 
 # 4. Personas 
