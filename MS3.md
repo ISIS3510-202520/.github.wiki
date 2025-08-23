@@ -4,7 +4,7 @@ The brainstorming process for this MS derives from previous brainstorming proces
 
 <img alt="image" src="https://github.com/user-attachments/assets/ff92e5df-3ba3-491f-8c01-95bc133155a9" />
 
-**Key concepts taught in class used: ideas divergence and convergence.**
+**Key concepts taught in class used: ideas divergence.**
 
 **Material used: Journey maps and Situations from [MS2](https://github.com/ISIS3510-202520/.github/wiki/MS2).**
 
@@ -15,6 +15,7 @@ The final ideas are:
 
 <img width="244" height="259" alt="image" src="https://github.com/user-attachments/assets/04fea6c3-a203-4fbe-b82a-4610630c2b0b" />
 
+**Key concepts taught in class used: ideas convergence.**
 
 # 3. Empathy maps
 #TODO: Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course.
