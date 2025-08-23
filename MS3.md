@@ -26,7 +26,7 @@ The final ideas are:
 <img alt="Empathy map 2" src="https://github.com/user-attachments/assets/21e576ff-bb70-4a16-91ae-2b2aa07fa3fa" />
 
 ## Empathy map 3
-<img alt="Empathy map 3" src="https://github.com/user-attachments/assets/66330fdb-9c5c-4c95-91d1-2d2bb96d372d" />
+<img alt="Empathy map 3" src="https://github.com/user-attachments/assets/dc3f0e87-04f9-4e83-b46a-dcab0af34bf6" />
 
 ## Empathy map 4
 <img alt="Empathy map 4" src="https://github.com/user-attachments/assets/79cda336-9071-46e3-80e4-040b4b7becf7" />
