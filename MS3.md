@@ -45,6 +45,7 @@ The final ideas are:
 <img alt="image" src="https://github.com/user-attachments/assets/bd2004b6-cbc7-4d77-a695-4059de408295" />
 
 ## Persona 3
+<img alt="image" src="https://github.com/user-attachments/assets/cae4426d-31e1-46f5-a7a3-3231fe9f0d96" />
 
 # 5. Solution for the problem we have selected
 #TODO: You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
