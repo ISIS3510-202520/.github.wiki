@@ -10,18 +10,18 @@
 
 | Problem | Alternative | Solution |
 |---------|-------------|----------|
-| 1. I do not know how to help my relative with his mental health. | Talking to experts about what to do on certain situations. | A mobile app with guidelines on how to help people with their mental health. |
+| 1. People do not know how to help my relative with his mental health. | Talking to experts about what to do on certain situations. | A mobile app with guidelines on how to help people with their mental health. |
 | 2. Ignorance about how to thread my own mental health issues. | Talking to experts about what to do on certain situations. | A mobile app with guidelines on how to thread my own mental health issues. |
 | 3. Not being consistent when trying something new. | Designing a plan with deadlines. | Gamification strategies to facilitate consistency. |
-| 4. Fear of losing control in public during an emotional crisis. | Carrying relaxation tools or contacting a therapist. | Emergency exercises (like breathing) directly available in the app. |
-| 5. Feeling overwhelmed with too much online information. | Searching blogs, forums or videos. | Curated exercises and journaling prompts summarized inside the app. |
-| 6. Parents not knowing how to support their children in crisis. | Attending parenting workshops or reading guides. | A section with step-by-step supportive actions for relatives. |
-| 7. Patients forgetting what to tell their psychologist. | Writing down notes manually in a notebook. | Journaling feature that summarizes weekly emotional states to share with therapists. |
-| 8. University students losing focus before exams because of anxiety. | Looking for temporary distractions. | Quick access to calming exercises (breathing, grounding) inside the app. |
-| 9. Workers exhausted from excessive workload and lack of breaks. | Searching time-management strategies. | Active break reminders integrated with gamification streaks. |
-| 10. Young adults starting habits but abandoning them quickly. | Following online influencers’ challenges. | Streak-based habit tracking with motivational summaries. |
-| 11. Feeling powerless in emotional overload moments. | Calling a friend or waiting until emotions pass. | A section for emergency contacts integrated directly in the app. |
-| 12. Psychologists struggling to provide support outside sessions. | Using chat or email communication. | App provides structured summaries of patient journaling to help therapists follow progress. |
+| 4. Feeling overwhelmed right before exams or presentations. | Looking for random online relaxation videos. | **Well-being Exercises** like breathing or mindfulness provide quick, guided relief. |
+| 5. In moments of crisis, students don’t know who to reach out to. | Calling random contacts or delaying asking for help. | **Emergency Contacts** section connects immediately to counselors, therapists, or trusted people. |
+| 6. Students forget to keep track of their emotions or skip reflection days. | Setting alarms or reminders on their phone. | **Notifications** remind them to journal, continue streaks, and celebrate progress. |
+| 7. Parents and relatives don’t understand how their child is progressing emotionally. | Relying only on what the student remembers to share. | **Summaries** provide a clear and structured overview that can be shared if the user chooses. |
+| 8. Students feel unmotivated to keep using wellness tools after the initial excitement. | Following influencer challenges that fade quickly. | **Achievements** system rewards milestones (7-day streaks, new entries), creating lasting motivation. |
+| 9. Students find it hard to articulate complex feelings in words. | Searching online “how to explain emotions.” | **Identify Emotions** uses intuitive visuals so users can log feelings without struggling with words. |
+| 10. Students feel powerless in sudden emotional overload. | Waiting until emotions pass or isolating themselves. | **Well-being Exercises** act as an immediate coping tool available anytime in the app. |
+| 11. Students fear losing their privacy when writing about emotions. | Avoiding journaling completely. | **Login with secure credentials** ensures privacy and protected access. |
+| 12. Students want to see real progress but don’t know if they are improving. | Relying only on memory of “good” and “bad” days. | **Summaries and Insights** highlight improvements and recurring struggles, showing concrete progress. |
 
 
 # 4. Context Canvas
