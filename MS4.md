@@ -22,6 +22,7 @@
 | 10. Students feel powerless in sudden emotional overload. | Waiting until emotions pass or isolating themselves. | **Well-being Exercises** act as an immediate coping tool available anytime in the app. |
 | 11. Students fear losing their privacy when writing about emotions. | Avoiding journaling completely. | **Login with secure credentials** ensures privacy and protected access. |
 | 12. Students want to see real progress but don’t know if they are improving. | Relying only on memory of “good” and “bad” days. | **Summaries and Insights** highlight improvements and recurring struggles, showing concrete progress. |
+| 13. Patients forgetting what to tell their psychologist. | Writing down notes manually in a notebook. | Journaling feature that summarizes weekly emotional states to share with therapists. |
 
 
 # 4. Context Canvas
