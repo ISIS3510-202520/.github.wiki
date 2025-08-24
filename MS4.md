@@ -10,7 +10,7 @@
 
 | Problem | Alternative | Solution |
 |---------|-------------|----------|
-| 1. People do not know how to help my relative with his mental health. | Talking to experts about what to do on certain situations. | A mobile app with guidelines on how to help people with their mental health. |
+| 1. People do not know how to help their relatives with his mental health. | Talking to experts about what to do on certain situations. | A mobile app with guidelines on how to help people with their mental health. |
 | 2. Ignorance about how to thread my own mental health issues. | Talking to experts about what to do on certain situations. | A mobile app with guidelines on how to thread my own mental health issues. |
 | 3. Not being consistent when trying something new. | Designing a plan with deadlines. | Gamification strategies to facilitate consistency. |
 | 4. Feeling overwhelmed right before exams or presentations. | Looking for random online relaxation videos. | **Well-being Exercises** like breathing or mindfulness provide quick, guided relief. |
