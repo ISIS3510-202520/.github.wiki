@@ -31,6 +31,27 @@ Nowdays the mental health has gained importance through the years, becouse its k
 
 # 5. Business questions
 
+## Type 1 – App’s Telemetry (1 question)
+- What percentage of users experience app crashes during journaling submissions, and in which specific modules do these crashes occur?
+
+## Type 2 – Direct User Experience Improvement (4 questions)
+- How many consecutive days has a user maintained their journaling streak, and when should the app send motivational reminders to prevent streak loss?  
+- Which well-being exercise do users engage with most often during moments flagged as high-stress?  
+- How long after receiving a notification do users typically engage with journaling or exercises?  
+- Which emotions are most frequently selected by a user in a given week, and how can the app summarize these into actionable insights for them?
+
+## Type 3 – Features Analysis (3 questions)
+- Which app features (journaling, summaries, exercises, emergency contacts) show the lowest weekly usage rates among students?  
+- What new emotional-support features are popular in competitor apps that our users currently do not have?  
+- Does the achievement system (badges, streak milestones) significantly increase daily active users compared to users who do not engage with gamified elements?
+
+## Type 4 – Benefits from Data (1 question)
+- Which anonymized emotional trends can be aggregated and shared with university well-being departments to design better student support programs?
+
+## Type 5 – * (1 question)
+- At what points in the app do users spend the longest time, and how can this insight both improve UX design and optimize placement of sponsored well-being content?
+
+
 #TODO
 
 ## Type 1: 1 question
