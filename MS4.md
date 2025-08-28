@@ -51,15 +51,6 @@ Type 4 – Benefits from Data (1 question)
 Type 5 – * (1 question)
 - At what points in the app do users spend the longest time, and how can this insight both improve UX design and optimize placement of sponsored well-being content?
 
-
-#TODO
-
-## Type 1: 1 question
-## Type 2: 4 questions
-## Type 3: 3 questions
-## Type 4: 1 question
-## Type 5: 1 question
-
 # 6. VD Map
 
 #TODO
