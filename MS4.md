@@ -2,6 +2,8 @@
 
 Nowdays the mental health has gained importance through the years, becouse its known how important it is for a comprehensive well-being. Sometimes, the lack of tools to manage emotions and stress causes anxiety these interfere with decision-making, interpersonal relationships and academic or work performance. Furthermore, social pressure to archive success without support in self-care and personal-development skills, these lack also make that people fall in a cycle in which anxiety limits development and lack of personal development icreases the possibility of an anxiety attacks.
 
+Here4U is an app designed to help students and young workers take care of their mental health. It offers short but effective exercises (such as journaling based on the RULER methodology, breathing exercises, etc.), tailored to the user’s needs, that can be done anywhere and at any time. The goal is to develop a strategy to maintain user engagement through a combination of notifications, streaks, and an engaging user interface. Additionally, the app is designed to serve as an emotional first aid kit, providing support and strategies for students to manage emotional crises and regain control, just by pressing a single button. 
+
 # 2. Analytic persona
 
 #TODO
