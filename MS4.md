@@ -54,6 +54,8 @@ Type 5 – * (1 question)
 # 6. VD Map
 
 [<img alt="VD-MAP-Vf" src="https://github.com/user-attachments/assets/f39d1930-6cc4-433f-a9ee-492f7ffbd392" />](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS4/VD-MAP.png)
+> [!TIP]
+> Click on the image to view the uploaded source in high quality.
 
 
 
