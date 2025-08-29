@@ -53,8 +53,7 @@ Type 5 – * (1 question)
 
 # 6. VD Map
 
-#TODO
-
+<img alt="VD-MAP-Vf" src="https://github.com/user-attachments/assets/f39d1930-6cc4-433f-a9ee-492f7ffbd392" />
 
 
 
