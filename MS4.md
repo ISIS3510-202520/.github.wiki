@@ -6,9 +6,7 @@ Here4U is an app designed to help students and young workers take care of their 
 
 # 2. Analytic persona
 
-<img width="1522" height="1636" alt="AnalyticsPersona" src="https://github.com/user-attachments/assets/653b1b50-aa85-4702-b6e8-9f1086c32f40" />
-
-
+<img alt="AnalyticsPersona" src="https://github.com/user-attachments/assets/653b1b50-aa85-4702-b6e8-9f1086c32f40" />
 
 # 3. Problems-Alternative-Solutions (PAS)
 
