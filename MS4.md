@@ -29,8 +29,9 @@ Here4U is an app designed to help students and young workers take care of their 
 
 # 4. Context Canvas
 
-<img alt="ContextCanvas drawio" src="https://github.com/user-attachments/assets/fed183ff-7a01-458f-ba05-f7aa2e9686fc" />
-
+[<img alt="ContextCanvas drawio" src="https://github.com/user-attachments/assets/fed183ff-7a01-458f-ba05-f7aa2e9686fc" />](https://github.com/ISIS3510-202520/.github/blob/main/S1/MS4/ContextCanvas.drawio.png)
+> [!TIP]
+> Click on the image to view the uploaded source in high quality.
 
 # 5. Business questions
 
