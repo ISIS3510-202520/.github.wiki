@@ -5,11 +5,9 @@
 
 ## Fonts
 ## Icons and Images
-* **Icons**
-For the icons we will use open source archive [FLATICON](https://www.flaticon.es/). It includes 50,500 IU icons and over 18M icons and vectors. All open source.
+* **Icons**: For the icons we will use open source archive [FLATICON](https://www.flaticon.es/). It includes 50,500 IU icons and over 18M icons and vectors. All open source.
 
-* **Images**
-For the images we will use royalte free images from [PIXABAY](https://pixabay.com/).
+* **Images**: For the images we will use royalte free images from [PIXABAY](https://pixabay.com/).
 
 ## UI Prototipe 
 ## Navigational patterns
