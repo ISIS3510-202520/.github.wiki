@@ -1,4 +1,11 @@
 # 1. Proposition of the Solution
+
+| **1. Check-in** | **2. Reflect & Care** | **3. Grow Consistently** | **4. Crisis Support** |
+|--------------------|--------------------------|-----------------------------|---------------------------|
+| Log in securely and record how you feel in seconds.<br>• Journaling with text or audio<br>• Emotion wheel with colors & shapes | Get personalized support that fits into your routine.<br>• Guided breathing & mindfulness<br>• AI-powered summaries that complement therapy | Stay motivated and build healthy habits over time.<br>• Daily streaks & achievements<br>• Smart reminders keep you engaged | When things get tough, help is one tap away.<br>• Emergency button with calming tools<br>• Quick access to trusted contacts |
+
+**Here4U helps students take care of their mental health through quick checkins, personalized support, and immediate crisis tools accessible anytime, anywhere.**
+
 # 2. UI/UX Design
 ## Colour Palette
 <img alt="Paleta" src="https://github.com/user-attachments/assets/5ef5a4c0-d4d5-4cb6-ad7d-b37b8098ed23" />
