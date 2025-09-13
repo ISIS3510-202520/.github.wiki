@@ -26,3 +26,10 @@ We will use Sans-Serif
 [Figma](https://www.figma.com/proto/eNr03Pbl40BiTc9W02cW0x/Untitled?node-id=4-442&t=Cp9OX3wkPnOlbzs1-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=21%3A9976)
 
 ## Navigational patterns
+
+As seen in the figma, some of the navigational patterns that are being used for the app are the following:
+
+* Hierarchical navigation: For stuff like navigating to the journals, Profile -> Journals -> Specific journal
+* Flat navigation: On the main screen of the app most top level destinations of the app are accessible
+* Gesture Based navigation: Even though it cant be reflected on the Figma (as it is not an actual device) gesture based navigation is useful to simplify navigating the app
+* Modal navigation: Used when creating a journal entry, it interrupts the main flow of the app to complete a task, in this case generating a journal entry
