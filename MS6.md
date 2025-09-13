@@ -22,4 +22,7 @@ We will use Sans-Serif
 * **Images**: For the images we will use royalte free images from [PIXABAY](https://pixabay.com/).
 
 ## UI Prototipe 
+
+[Figma](https://www.figma.com/proto/eNr03Pbl40BiTc9W02cW0x/Untitled?node-id=4-442&t=Cp9OX3wkPnOlbzs1-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=21%3A9976)
+
 ## Navigational patterns
