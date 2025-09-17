@@ -18,7 +18,8 @@
 <img height="600" alt="image" src="https://github.com/user-attachments/assets/77cb6228-c4ef-4767-8178-a592b2bcec3d" />
 
 * Register view
-<img height="600" alt="image" src="https://github.com/user-attachments/assets/f150188d-0580-42e4-ae85-c910df9c3fa2" />
+<img height="600" alt="image" src="https://github.com/user-attachments/assets/f150188d-0580-42e4-ae85-c910df9c3fa2" /> <img height="600" alt="image" src="https://github.com/user-attachments/assets/d912aaa9-c262-4d88-ae56-93813059511c" /> 
+
 
 ### Esteban Benavides implemented views:
 ### Juan Diego Niebles implemented views:
