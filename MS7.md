@@ -20,7 +20,7 @@
 
 * Register view (with error handling)
 
-<img  alt="image" src="https://github.com/user-attachments/assets/f150188d-0580-42e4-ae85-c910df9c3fa2" /> <img height="600" alt="image" src="https://github.com/user-attachments/assets/d912aaa9-c262-4d88-ae56-93813059511c" /> 
+<img height="600" alt="image" src="https://github.com/user-attachments/assets/f150188d-0580-42e4-ae85-c910df9c3fa2" /> <img height="600" alt="image" src="https://github.com/user-attachments/assets/d912aaa9-c262-4d88-ae56-93813059511c" /> 
 <img height="600" alt="image" src="https://github.com/user-attachments/assets/0acdc405-2290-46bb-8779-6d0c5a345004" />
 <img alt="image" src="https://github.com/user-attachments/assets/2784afde-4f9d-41af-a20d-f76cf064d238" />
 
