@@ -20,7 +20,7 @@
 
 * Register view (with error handling)
 
-<img height="600" alt="image" src="https://github.com/user-attachments/assets/2e38c729-28b6-47ed-b245-76305d663cdf" /> <img height="600"alt="image" src="https://github.com/user-attachments/assets/c2132b5b-28d8-44f1-9da3-00ee96ae0ffb" />
+<img height="600" alt="image" src="https://github.com/user-attachments/assets/2e38c729-28b6-47ed-b245-76305d663cdf" /> <img height="600" alt="image" src="https://github.com/user-attachments/assets/c2132b5b-28d8-44f1-9da3-00ee96ae0ffb" />
 <img alt="image" src="https://github.com/user-attachments/assets/bd082e38-c07b-4823-8b42-8b78729db56f" />
 
 * Forgot password view
