@@ -25,6 +25,18 @@ Emergency contacts and the crisis button provide a clear path to help when a use
 
 ## How do the CAS features help me to generate value?
 
+### Time of day and routine
+The system can send reminders when users are most likely to be available or in need of reflection. This increases the chance they respond and maintain their streak.
+
+### Calendar and therapy appointments
+CAS can generate summaries for the exact period between therapy sessions and remind users to check in before and after. This strengthens the app’s usefulness as a complement to therapy.
+
+### Sentiment and recent behavior trends
+If the app detects a pattern of negative emotions, it can send more supportive notifications or suggest well-being exercises. This personalization keeps users engaged and supported during tough times.
+
+### Contact availability
+In an emergency, CAS can prioritize which contacts to notify based on who is currently reachable. This reduces time to response and improves crisis outcomes.
+
 # 2. Design in 2*(6) implemented views
 
 ## Kotlin
