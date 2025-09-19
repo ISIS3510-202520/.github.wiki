@@ -2,6 +2,21 @@
 
 ## How do the smart features help me to generate value?
 
+* Increase engagement & retention
+  * Activity Streak + Notifications → daily habit formation → higher DAU/MAU and longer LTV.
+* Lower friction & adoption
+  * 4-digit login + short techniques → fast onboarding → higher signup→activation conversion.
+* Immediate, clinically useful support
+  * Well-being Exercises + Emergency Button → on-the-spot aid (emotional first aid) → builds trust and reduces harm.
+* Clinical and therapist value
+  * AI Summaries of journal entries → concise session-to-session summaries for therapists → stronger clinician adoption and upsell potential.
+* Emotional literacy and outcomes
+  * Journaling using RULER + Identify Emotions (colors/shapes) → repeated practice → improved self-awareness and measurable wellbeing gains.
+* Motivation & gamification
+  * Achievements/badges → reward loops → short-term retention improvements.
+* Safety & escalation
+  * Emergency Contacts + Button → clear escalation path in crises → operational risk mitigation.
+
 ## How do the CAS features help me to generate value?
 
 # 2. Design in 2*(6) implemented views
