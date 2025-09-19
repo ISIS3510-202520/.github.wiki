@@ -2,20 +2,26 @@
 
 ## How do the smart features help me to generate value?
 
-* Increase engagement & retention
-  * Activity Streak + Notifications → daily habit formation → higher DAU/MAU and longer LTV.
-* Lower friction & adoption
-  * 4-digit login + short techniques → fast onboarding → higher signup→activation conversion.
-* Immediate, clinically useful support
-  * Well-being Exercises + Emergency Button → on-the-spot aid (emotional first aid) → builds trust and reduces harm.
-* Clinical and therapist value
-  * AI Summaries of journal entries → concise session-to-session summaries for therapists → stronger clinician adoption and upsell potential.
-* Emotional literacy and outcomes
-  * Journaling using RULER + Identify Emotions (colors/shapes) → repeated practice → improved self-awareness and measurable wellbeing gains.
-* Motivation & gamification
-  * Achievements/badges → reward loops → short-term retention improvements.
-* Safety & escalation
-  * Emergency Contacts + Button → clear escalation path in crises → operational risk mitigation.
+### Increase engagement and retention
+The activity streak and notifications encourage users to check in daily and form a habit around journaling and reflection. This leads to higher daily active users (DAU) and long-term retention.
+
+### Lower friction and adoption
+Using simple exercises reduces onboarding effort and makes the app easier to use. This increases the rate of users who sign up and actually complete their first journaling entry.
+
+### Immediate, clinically useful support
+Well-being exercises and the emergency button provide users with immediate tools to manage crises or strong emotions. This builds trust and shows that the app is helpful in the moments that matter most.
+
+### Clinical and therapist value
+AI summaries give both users and therapists a concise overview of emotional patterns between therapy sessions. This improves the quality of therapy sessions and strengthens clinician adoption.
+
+### Emotional literacy and outcomes
+Journaling using the RULER methodology and the emotion palette helps users practice identifying and labeling emotions. Over time, this improves emotional awareness and regulation.
+
+### Motivation and gamification
+Achievements and badges reward users for milestones like streaks and first positive entries. This keeps them motivated to keep coming back and engaging with the app.
+
+### Safety and escalation
+Emergency contacts and the crisis button provide a clear path to help when a user needs it most. This reduces risk and adds a strong layer of trust and responsibility to the app.
 
 ## How do the CAS features help me to generate value?
 
