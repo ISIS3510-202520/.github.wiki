@@ -46,6 +46,7 @@ In an emergency, CAS can prioritize which contacts to notify based on who is cur
 ![WhatsApp Image 2025-09-19 at 23 35 51_8c8ab7d3](https://github.com/user-attachments/assets/e08ab388-5078-48eb-beb3-e724ade5b38e)
 
 * Journaling
+![WhatsApp Image 2025-09-19 at 23 36 48_e638c4e0](https://github.com/user-attachments/assets/80bcf252-b858-4142-908c-7e1ef055c5dc)
 
 
 
