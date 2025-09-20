@@ -44,6 +44,15 @@ In an emergency, CAS can prioritize which contacts to notify based on who is cur
 ### Sara Valentina Rozo Oviedo implemented views:
 ### Juan Manuel Ramírez Sánchez implemented views:
 
+Wellbeing exericises view: 
+
+<img width="404" height="395" alt="image" src="https://github.com/user-attachments/assets/4ba34acd-fb90-4a64-b57a-2b49c6665493" />
+
+Ai summaries view: 
+
+<img width="383" height="862" alt="image" src="https://github.com/user-attachments/assets/0181e3f6-8efc-4b74-b6b7-f06e41341959" />
+
+
 ## [Flutter](https://github.com/ISIS3510-202520/Flutter/tree/develop)
 
 ### Carlos Andrés Peña implemented views:
