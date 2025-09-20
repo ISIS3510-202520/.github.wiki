@@ -59,6 +59,7 @@ In an emergency, CAS can prioritize which contacts to notify based on who is cur
 Wellbeing exercises view: 
 
 <img width="404" height="395" alt="image" src="https://github.com/user-attachments/assets/4ba34acd-fb90-4a64-b57a-2b49c6665493" />
+
 ![WhatsApp Image 2025-09-19 at 23 36 48_e638c4e0](https://github.com/user-attachments/assets/0db8ee6f-a2fd-494d-ab51-829ad9aab2cb)
 
 Ai summaries view: 
