@@ -71,3 +71,11 @@ In an emergency, CAS can prioritize which contacts to notify based on who is cur
 
 
 ### Juan Diego Niebles implemented views:
+
+* Home page
+
+<img width="447" height="997" alt="image" src="https://github.com/user-attachments/assets/1ef4f3f9-55dd-48c9-861d-36a4fef9d7bf" />
+
+* Profile view
+
+<img width="749" height="1432" alt="image" src="https://github.com/user-attachments/assets/77844c9d-118e-4938-82e8-7dea6898f00c" />
