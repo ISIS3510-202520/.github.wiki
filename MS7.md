@@ -41,6 +41,9 @@ In an emergency, CAS can prioritize which contacts to notify based on who is cur
 
 ## Kotlin
 ### Andrea Rodriguez Salinas implemented views:
+<img width="376" height="825" alt="image" src="https://github.com/user-attachments/assets/3ebb7b28-14ad-4925-85e2-adba76bda8ae" />
+<img width="365" height="828" alt="image" src="https://github.com/user-attachments/assets/5a4a22d6-4295-4b9c-bb6e-02a15096cd66" />
+
 ### Sara Valentina Rozo Oviedo implemented views:
 * Identify emotions view
 ![WhatsApp Image 2025-09-19 at 23 35 51_8c8ab7d3](https://github.com/user-attachments/assets/e08ab388-5078-48eb-beb3-e724ade5b38e)
