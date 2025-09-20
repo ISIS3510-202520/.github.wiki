@@ -66,7 +66,7 @@ In an emergency, CAS can prioritize which contacts to notify based on who is cur
 * Identify emotions view
 <img width="624" height="1384" alt="image" src="https://github.com/user-attachments/assets/7a69958b-8628-4fd1-bcd6-76e56e3f27ee" />
 
-*New journal entry view
+* New journal entry view
 <img width="632" height="1377" alt="image" src="https://github.com/user-attachments/assets/99032605-80ee-494d-9810-26dfa8412cfb" />
 
 
