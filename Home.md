@@ -16,6 +16,6 @@
 * [MS3](https://github.com/ISIS3510-202520/.github/wiki/MS3)
 * [MS4](https://github.com/ISIS3510-202520/.github/wiki/MS4)
 
-# Sprint 2
+# [Sprint 2](https://github.com/ISIS3510-202520/.github/wiki/S2)
 * [MS6](https://github.com/ISIS3510-202520/.github/wiki/MS6)
 * [MS7](https://github.com/ISIS3510-202520/.github/wiki/MS7)
