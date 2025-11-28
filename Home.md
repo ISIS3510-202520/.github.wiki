@@ -21,3 +21,4 @@
 * [MS7](https://github.com/ISIS3510-202520/.github/wiki/MS7)
 
 # [Sprint 3](https://github.com/ISIS3510-202520/.github/wiki/S3)
+# [Sprint 4](https://github.com/ISIS3510-202520/.github/wiki/S4)
